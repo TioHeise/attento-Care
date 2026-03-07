@@ -3,7 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Attento Home Care - Cuidar é vocação.</title>
+    <title>Attento Home Care - Cuidar é vocação</title>
+    
+    <!-- Meta tags para preview no WhatsApp/Facebook -->
+    <meta property="og:title" content="Attento Home Care - Cuidado em casa">
+    <meta property="og:description" content="Serviços de home care: médicos, psicólogos, cuidadores e enfermagem no conforto da sua casa.">
+    <meta property="og:image" content="https://seudominio.com/logo.png">
+    <meta property="og:type" content="website">
+    
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -98,6 +105,11 @@
         .logo-container {
             filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
         }
+        .logo-img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
     </style>
 </head>
 <body class="font-body bg-attento-cream text-gray-800 overflow-x-hidden">
@@ -112,8 +124,9 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-24">
                 <div class="flex items-center space-x-3">
-                    <div class="logo-container w-16 h-16 relative">
-                        <img src="/mnt/kimi/upload/Design sem nome.png" alt="Attento Home Care Logo" class="w-full h-full object-contain">
+                    <!-- LOGO NO HEADER -->
+                    <div class="logo-container w-16 h-16 relative bg-white rounded-lg p-1 shadow-md">
+                        <img src="logo.png" alt="Attento Home Care Logo" class="logo-img">
                     </div>
                     <div class="flex flex-col">
                         <span class="font-heading text-2xl font-bold text-attento-navy tracking-tight">ATTENTO</span>
@@ -164,7 +177,7 @@
                             <div class="w-10 h-10 rounded-full bg-attento-mint border-2 border-white flex items-center justify-center text-white text-xs font-bold">TF</div>
                             <div class="w-10 h-10 rounded-full bg-attento-gold border-2 border-white flex items-center justify-center text-white text-xs font-bold">AS</div>
                         </div>
-                        <p class="font-medium">+500 famílias atendidas com excelência</p>
+                        <p class="font-medium">Aqui, seus entes são atendidos com excelência</p>
                     </div>
                 </div>
                 <div class="relative lg:h-[600px] flex items-center justify-center">
@@ -189,7 +202,7 @@
                                 <div class="flex-1 h-3 bg-gray-200 rounded-full overflow-hidden">
                                     <div class="h-full bg-gradient-to-r from-attento-mint to-attento-navy w-4/5 rounded-full"></div>
                                 </div>
-                                <span class="text-xs text-gray-500 font-bold">92% Satisfação</span>
+                                <span class="text-xs text-gray-500 font-bold">96% Satisfação</span>
                             </div>
                             <div class="grid grid-cols-3 gap-2 mt-4">
                                 <div class="text-center p-2 bg-attento-navy/5 rounded-lg">
@@ -223,7 +236,7 @@
             </div>
             
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Service Card 1: Cuidador -->
+                <!-- Service Cards -->
                 <div class="service-card bg-white p-8 rounded-2xl shadow-lg cursor-pointer group relative overflow-hidden" onclick="selectService('cuidador')">
                     <div class="absolute top-0 right-0 w-20 h-20 bg-attento-gold/10 rounded-bl-full -mr-10 -mt-10 transition-all group-hover:bg-attento-gold/20"></div>
                     <div class="w-14 h-14 bg-attento-navy rounded-2xl flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform shadow-lg">🤝</div>
@@ -235,7 +248,6 @@
                     </div>
                 </div>
 
-                <!-- Service Card 2: Enfermagem -->
                 <div class="service-card bg-white p-8 rounded-2xl shadow-lg cursor-pointer group relative overflow-hidden" onclick="selectService('enfermagem')">
                     <div class="absolute top-0 right-0 w-20 h-20 bg-attento-mint/10 rounded-bl-full -mr-10 -mt-10 transition-all group-hover:bg-attento-mint/20"></div>
                     <div class="w-14 h-14 bg-attento-mint rounded-2xl flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform shadow-lg">💉</div>
@@ -247,7 +259,6 @@
                     </div>
                 </div>
 
-                <!-- Service Card 3: Fisioterapia -->
                 <div class="service-card bg-white p-8 rounded-2xl shadow-lg cursor-pointer group relative overflow-hidden" onclick="selectService('fisioterapia')">
                     <div class="absolute top-0 right-0 w-20 h-20 bg-attento-navy/10 rounded-bl-full -mr-10 -mt-10 transition-all group-hover:bg-attento-navy/20"></div>
                     <div class="w-14 h-14 bg-attento-gold rounded-2xl flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform shadow-lg">🏃</div>
@@ -259,7 +270,6 @@
                     </div>
                 </div>
 
-                <!-- Service Card 4: Terapia Ocupacional -->
                 <div class="service-card bg-white p-8 rounded-2xl shadow-lg cursor-pointer group relative overflow-hidden" onclick="selectService('terapia')">
                     <div class="absolute top-0 right-0 w-20 h-20 bg-attento-gold/10 rounded-bl-full -mr-10 -mt-10 transition-all group-hover:bg-attento-gold/20"></div>
                     <div class="w-14 h-14 bg-gradient-to-br from-attento-navy to-attento-mint rounded-2xl flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform shadow-lg">🧠</div>
@@ -271,20 +281,18 @@
                     </div>
                 </div>
 
-                <!-- Service Card 5: Consulta Médica (NOVO) -->
                 <div class="service-card bg-white p-8 rounded-2xl shadow-lg cursor-pointer group relative overflow-hidden border-2 border-attento-gold/30" onclick="selectService('medica')">
                     <div class="absolute top-0 right-0 w-20 h-20 bg-attento-gold/20 rounded-bl-full -mr-10 -mt-10 transition-all group-hover:bg-attento-gold/30"></div>
                     <div class="absolute top-4 left-4 bg-attento-gold text-white text-xs font-bold px-2 py-1 rounded-full">NOVO</div>
                     <div class="w-14 h-14 bg-attento-navy rounded-2xl flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform shadow-lg mt-2">👨‍⚕️</div>
                     <h3 class="font-heading text-xl font-bold text-attento-navy mb-2">Consulta Médica</h3>
-                    <p class="text-gray-600 text-sm mb-4">Atendimento médico especializado em domicílio. Clínico geral, geriatra e outras especialidades.</p>
+                    <p class="text-gray-600 text-sm mb-4">Atendimento médico especializado em domicílio. Clínico geral e psiquiatras.</p>
                     <div class="flex items-center text-attento-mint font-bold text-sm">
                         <span>Agendar</span>
                         <svg class="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </div>
                 </div>
 
-                <!-- Service Card 6: Atendimento Psicológico (NOVO) -->
                 <div class="service-card bg-white p-8 rounded-2xl shadow-lg cursor-pointer group relative overflow-hidden border-2 border-attento-mint/30" onclick="selectService('psicologico')">
                     <div class="absolute top-0 right-0 w-20 h-20 bg-attento-mint/20 rounded-bl-full -mr-10 -mt-10 transition-all group-hover:bg-attento-mint/30"></div>
                     <div class="absolute top-4 left-4 bg-attento-mint text-white text-xs font-bold px-2 py-1 rounded-full">NOVO</div>
@@ -333,7 +341,7 @@
                         </select>
                     </div>
 
-                    <!-- Step 2: Specialty Selection (for Medical and Psychological) -->
+                    <!-- Specialty Selection -->
                     <div class="space-y-4 hidden" id="specialtySection">
                         <label class="block text-sm font-bold text-attento-navy uppercase tracking-wide font-heading">1.1. Especialidade</label>
                         <select id="specialtySelect" class="w-full p-4 bg-gray-50 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-attento-mint focus:border-transparent transition-all text-gray-700 font-body">
@@ -341,23 +349,19 @@
                         </select>
                     </div>
 
-                    <!-- Step 3: Date Selection -->
+                    <!-- Step 2: Date Selection -->
                     <div class="space-y-4">
                         <label class="block text-sm font-bold text-attento-navy uppercase tracking-wide font-heading">2. Selecione a Data</label>
-                        <div class="grid grid-cols-4 sm:grid-cols-7 gap-2" id="dateContainer">
-                            <!-- Generated by JS -->
-                        </div>
+                        <div class="grid grid-cols-4 sm:grid-cols-7 gap-2" id="dateContainer"></div>
                     </div>
 
-                    <!-- Step 4: Time Selection -->
+                    <!-- Step 3: Time Selection -->
                     <div class="space-y-4" id="timeSection">
                         <label class="block text-sm font-bold text-attento-navy uppercase tracking-wide font-heading">3. Escolha o Horário</label>
-                        <div class="grid grid-cols-3 sm:grid-cols-4 gap-3" id="timeContainer">
-                            <!-- Generated by JS -->
-                        </div>
+                        <div class="grid grid-cols-3 sm:grid-cols-4 gap-3" id="timeContainer"></div>
                     </div>
 
-                    <!-- Step 5: Personal Info -->
+                    <!-- Step 4: Personal Info -->
                     <div class="space-y-4">
                         <label class="block text-sm font-bold text-attento-navy uppercase tracking-wide font-heading">4. Dados de Contato</label>
                         <div class="grid sm:grid-cols-2 gap-4">
@@ -366,13 +370,11 @@
                         </div>
                         <input type="text" id="patientAddress" placeholder="Endereço completo" class="w-full p-4 bg-gray-50 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-attento-mint focus:border-transparent transition-all font-body">
                         
-                        <!-- Notes field for Medical and Psychological -->
                         <div id="notesSection" class="hidden">
                             <textarea id="patientNotes" placeholder="Descreva brevemente o motivo da consulta ou sintomas observados..." rows="3" class="w-full p-4 bg-gray-50 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-attento-mint focus:border-transparent transition-all font-body resize-none"></textarea>
                         </div>
                     </div>
 
-                    <!-- Submit Button -->
                     <button onclick="sendToWhatsApp()" class="w-full btn-whatsapp text-white font-bold py-4 px-8 rounded-xl transition-all transform hover:scale-[1.02] shadow-lg flex items-center justify-center gap-3 text-lg font-heading">
                         <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
                         Confirmar pelo WhatsApp
@@ -386,48 +388,6 @@
         </div>
     </section>
 
-    <!-- How it Works -->
-    <section id="how-it-works" class="py-20 bg-attento-cream">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <span class="text-attento-gold font-bold tracking-widest uppercase text-sm">Processo Simples</span>
-                <h2 class="font-heading text-4xl font-bold text-attento-navy mb-4 mt-2">Como Funciona</h2>
-                <p class="text-gray-600">Três passos simples para garantir o melhor cuidado em casa</p>
-            </div>
-            
-            <div class="grid md:grid-cols-3 gap-8 relative">
-                <div class="hidden md:block absolute top-1/3 left-0 w-full h-1 bg-gradient-to-r from-attento-navy via-attento-mint to-attento-gold opacity-20 -z-10"></div>
-                
-                <div class="text-center space-y-4">
-                    <div class="w-24 h-24 bg-white rounded-full flex items-center justify-center text-3xl mx-auto mb-4 relative shadow-xl border-4 border-attento-navy">
-                        <span class="text-attento-navy font-heading font-bold">1</span>
-                        <div class="absolute -bottom-2 -right-2 w-8 h-8 bg-attento-gold rounded-full flex items-center justify-center text-white text-xs font-bold">✓</div>
-                    </div>
-                    <h3 class="font-heading text-xl font-bold text-attento-navy">Escolha</h3>
-                    <p class="text-gray-600 px-4">Selecione o tipo de cuidado, especialidade e o melhor horário</p>
-                </div>
-                
-                <div class="text-center space-y-4">
-                    <div class="w-24 h-24 bg-white rounded-full flex items-center justify-center text-3xl mx-auto mb-4 relative shadow-xl border-4 border-attento-mint">
-                        <span class="text-attento-mint font-heading font-bold">2</span>
-                        <div class="absolute -bottom-2 -right-2 w-8 h-8 bg-attento-gold rounded-full flex items-center justify-center text-white text-xs font-bold">✓</div>
-                    </div>
-                    <h3 class="font-heading text-xl font-bold text-attento-navy">Confirme</h3>
-                    <p class="text-gray-600 px-4">Envie seus dados pelo WhatsApp e receba nossa resposta rápida</p>
-                </div>
-                
-                <div class="text-center space-y-4">
-                    <div class="w-24 h-24 bg-white rounded-full flex items-center justify-center text-3xl mx-auto mb-4 relative shadow-xl border-4 border-attento-gold">
-                        <span class="text-attento-gold font-heading font-bold">3</span>
-                        <div class="absolute -bottom-2 -right-2 w-8 h-8 bg-attento-navy rounded-full flex items-center justify-center text-white text-xs font-bold">✓</div>
-                    </div>
-                    <h3 class="font-heading text-xl font-bold text-attento-navy">Receba o Cuidado</h3>
-                    <p class="text-gray-600 px-4">Nosso profissional chega no horário agendado com todo carinho</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Contact Section -->
     <section id="contact" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -435,7 +395,7 @@
                 <div>
                     <span class="text-attento-mint font-bold tracking-widest uppercase text-sm">Fale Conosco</span>
                     <h2 class="font-heading text-4xl font-bold text-attento-navy mb-6 mt-2">Estamos aqui para ajudar</h2>
-                    <p class="text-gray-600 mb-8 text-lg">Entre em contato conosco para tirar dúvidas ou agendar uma visita de avaliação gratuita.</p>
+                    <p class="text-gray-600 mb-8 text-lg">Entre em contato conosco para tirar dúvidas ou agendar uma visita de avaliação.</p>
                     
                     <div class="space-y-6">
                         <div class="flex items-center gap-4">
@@ -444,7 +404,7 @@
                             </div>
                             <div>
                                 <p class="text-sm text-gray-500">Telefone/WhatsApp</p>
-                                <p class="font-bold text-attento-navy text-lg">(39) 98425-1718</p>
+                                <p class="font-bold text-attento-navy text-lg">(38) 98425-1718</p>
                             </div>
                         </div>
                         
@@ -464,16 +424,17 @@
                             </div>
                             <div>
                                 <p class="text-sm text-gray-500">Atendimento</p>
-                                <p class="font-bold text-attento-navy text-lg">Montes Claros - MG</p>
+                                <p class="font-bold text-attento-navy text-lg">Montes Claros , Minas Gerais</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 
+                <!-- LOGO NA SEÇÃO DE CONTATO -->
                 <div class="bg-attento-cream p-8 rounded-3xl border-2 border-attento-gold/30">
                     <div class="flex items-center gap-4 mb-6">
-                        <div class="logo-container w-20 h-20">
-                            <img src="/mnt/kimi/upload/Design sem nome.png" alt="Attento Home Care Logo" class="w-full h-full object-contain">
+                        <div class="logo-container w-24 h-24 bg-white rounded-2xl p-2 shadow-lg">
+                            <img src="logo.png" alt="Attento Home Care Logo" class="logo-img">
                         </div>
                         <div>
                             <h3 class="font-heading text-2xl font-bold text-attento-navy">Attento Home Care</h3>
@@ -502,8 +463,9 @@
             <div class="grid md:grid-cols-4 gap-8">
                 <div class="col-span-2">
                     <div class="flex items-center space-x-3 mb-4">
+                        <!-- LOGO NO FOOTER -->
                         <div class="logo-container w-12 h-12 bg-white rounded-lg p-1">
-                            <img src="/mnt/kimi/upload/Design sem nome.png" alt="Attento Home Care Logo" class="w-full h-full object-contain">
+                            <img src="logo.png" alt="Attento Home Care Logo" class="logo-img">
                         </div>
                         <div>
                             <span class="font-heading text-xl font-bold">ATTENTO</span>
@@ -524,43 +486,31 @@
                     <h4 class="font-heading font-bold mb-4 text-attento-gold">Contato</h4>
                     <ul class="space-y-2 text-sm text-gray-300">
                         <li>📍 Montes Claros - MG</li>
-                        <li>📞 (38) 984251718</li>
+                        <li>📞 (38) 98425-1718 </li>
                         <li>✉️ contato@attentohomecare.com.br</li>
-                        <li>👨🏽‍⚕️ Responsável técnico: Dr. Luís Rocha CRM:112607</li>
-                        <li>🕐 24 horas por dia</li>
+                        <li>👨🏽‍⚕️ Responsável técnico: Dr. Luís Rocha |🩺 CRM: 112607</li>
+                        <li>🕐 24 horas por dia (verificar disponibilidade no Whatsapp)</li>
                     </ul>
                 </div>
             </div>
             <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm">
-                <p>&copy; 2024 Attento Home Care. Todos os direitos reservados. | Cuidado com atenção 💛 | CNPJ: 63.921.791/0001-02 </p>
+                <p>&copy; 2024 Attento Home Care. Todos os direitos reservados. | Cuidado com atenção 💛 | CNPJ: 63921791/0001-02 - Luís Rocha Serviços Médicos LTDA</p>
             </div>
         </div>
     </footer>
 
     <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/5511999999999" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-all transform hover:scale-110 z-50 animate-pulse-slow flex items-center gap-2 pr-6">
+    <a href="https://wa.me/5538984251718" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-all transform hover:scale-110 z-50 animate-pulse-slow flex items-center gap-2 pr-6">
         <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
         <span class="font-bold hidden sm:inline">Fale Conosco</span>
     </a>
 
     <script>
-        // Specialty options for Medical and Psychological services
         const specialties = {
-            'Consulta Médica': [
-                'Clínico Geral',
-                'Psiquiatra'
-            ],
-            'Atendimento Psicológico': [
-                'Psicologia Clínica',
-                'Psicogerontologia',
-                'Neuropsicologia',
-                'Psicologia Hospitalar',
-                'Terapia Cognitivo-Comportamental',
-                'Aconselhamento Familiar'
-            ]
+            'Consulta Médica': ['Clínico Geral', Psiquiatra'],
+            'Atendimento Psicológico': ['Psicologia Clínica', 'Psicogerontologia', 'Neuropsicologia',  'Terapia Cognitivo-Comportamental', 'Aconselhamento Familiar']
         };
 
-        // Generate next 7 days
         const days = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
         const months = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
         let selectedDate = null;
@@ -591,7 +541,6 @@
                     selectedDate = date;
                 };
                 container.appendChild(dayDiv);
-                
                 if (i === 0) selectedDate = date;
             }
         }
@@ -599,7 +548,6 @@
         function showTimeSlots() {
             const container = document.getElementById('timeContainer');
             container.innerHTML = '';
-            
             const times = ['08:00', '09:00', '10:00', '11:00', '14:00', '15:00', '16:00', '17:00', '18:00', '19:00'];
             
             times.forEach(time => {
@@ -621,12 +569,9 @@
             const specialtySelect = document.getElementById('specialtySelect');
             const notesSection = document.getElementById('notesSection');
             
-            // Show/hide specialty selection for Medical and Psychological services
             if (specialties[service]) {
                 specialtySection.classList.remove('hidden');
                 notesSection.classList.remove('hidden');
-                
-                // Populate specialties
                 specialtySelect.innerHTML = '<option value="">Selecione a especialidade...</option>';
                 specialties[service].forEach(spec => {
                     const option = document.createElement('option');
@@ -674,7 +619,6 @@
                 return;
             }
             
-            // Validate specialty for Medical and Psychological services
             if (specialties[service] && !specialty) {
                 alert('Por favor, selecione a especialidade desejada.');
                 return;
@@ -683,39 +627,23 @@
             const dateStr = selectedDate.toLocaleDateString('pt-BR');
             let message = `Olá! Gostaria de agendar um atendimento da Attento Home Care:%0A%0A*Serviço:* ${service}`;
             
-            if (specialty) {
-                message += `%0A*Especialidade:* ${specialty}`;
-            }
-            
+            if (specialty) message += `%0A*Especialidade:* ${specialty}`;
             message += `%0A*Data:* ${dateStr}%0A*Horário:* ${selectedTime}%0A*Nome:* ${name}%0A*Telefone:* ${phone}%0A*Endereço:* ${address}`;
-            
-            if (notes) {
-                message += `%0A*Observações:* ${notes}`;
-            }
-            
+            if (notes) message += `%0A*Observações:* ${notes}`;
             message += `%0A%0AAguardo retorno. Obrigado!`;
             
-            const whatsappNumber = '5511999999999';
-            const url = `https://wa.me/${whatsappNumber}?text=${message}`;
-            
-            window.open(url, '_blank');
+            const whatsappNumber = '5538984251718';
+            window.open(`https://wa.me/${whatsappNumber}?text=${message}`, '_blank');
         }
 
-        // Initialize
         generateDates();
         showTimeSlots();
-
-        // Event listener for service selection
         document.getElementById('serviceSelect').addEventListener('change', handleServiceChange);
-
-        // Navbar scroll effect
+        
         window.addEventListener('scroll', () => {
             const navbar = document.getElementById('navbar');
-            if (window.scrollY > 50) {
-                navbar.classList.add('shadow-lg');
-            } else {
-                navbar.classList.remove('shadow-lg');
-            }
+            if (window.scrollY > 50) navbar.classList.add('shadow-lg');
+            else navbar.classList.remove('shadow-lg');
         });
     </script>
 </body>
